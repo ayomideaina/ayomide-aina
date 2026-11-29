@@ -9,6 +9,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary-color': 'var(--primary-color)',
+              'color-accent': 'var(--color-accent)',
+              'b-icon-color': 'var(--b-icon-color)',
+            },
+          },
+        },
+      };
+    </script>
     <link rel="stylesheet" href="assets/css/style.css" />
     <link
     rel="stylesheet"
@@ -22,16 +35,16 @@
     <header class="fixed w-full top-0 bg-white dark:bg-gray-900 shadow z-50" style=" font-family: var(--heading-font); ">
         <div class="max-w-6xl mx-auto flex justify-between items-center py-5 md:px-10 px-6">
          
-            <a href="#" class="font-bold text-lg md:text-2xl text-[var(--primary-color)]" >
+            <a href="#" class="font-bold text-lg md:text-2xl text-primary-color" >
                 Ayomide<span class="text-gray-800 dark:text-gray-100"> A.</span>
             </a>
 
             <nav id="navMenu" class="hidden md:flex space-x-8 text-2sm">
-                <a href="#about" class="hover:text-[var(--primary-color)] transition-colors duration-300">About</a>
-                <a href="#skills" class="hover:text-[var(--primary-color)] transition-colors duration-300">Skills</a>
-                <a href="#experience" class="hover:text-[var(--primary-color)] transition-colors duration-300">Experiences</a>
-                <a href="#projects" class="hover:text-[var(--primary-color)] transition-colors duration-300">Projects</a>
-                <a href="#contact" class="hover:text-[var(--primary-color)] transition-colors duration-300">Contact Me</a>
+                <a href="#about" class="hover:text-primary-color transition-colors duration-300">About</a>
+                <a href="#skills" class="hover:text-primary-color transition-colors duration-300">Skills</a>
+                <a href="#experience" class="hover:text-primary-color transition-colors duration-300">Experiences</a>
+                <a href="#projects" class="hover:text-primary-color transition-colors duration-300">Projects</a>
+                <a href="#contact" class="hover:text-primary-color transition-colors duration-300">Contact Me</a>
             </nav>
 
             <div class="md:hidden">
@@ -43,11 +56,11 @@
         
         <div id="mobileMenu" class="hidden md:hidden bg-white dark:bg-gray-800 w-full shadow-lg">
             <div class="flex flex-col px-6 py-4 space-y-4">
-            <a href="#about" class="hover:text-[var(--primary-color)] transition-colors duration-300">About</a>
-            <a href="#skills" class="hover:text-[var(--primary-color)] transition-colors duration-300">Skills</a>
-            <a href="#experience" class="hover:text-[var(--primary-color)] transition-colors duration-300">Experiences</a>
-            <a href="#projects" class="hover:text-[var(--primary-color)] transition-colors duration-300">Projects</a>
-            <a href="#contact" class="hover:text-[var(--primary-color)] transition-colors duration-300">Contact Me</a>
+            <a href="#about" class="hover:text-primary-color transition-colors duration-300">About</a>
+            <a href="#skills" class="hover:text-primary-color transition-colors duration-300">Skills</a>
+            <a href="#experience" class="hover:text-primary-color transition-colors duration-300">Experiences</a>
+            <a href="#projects" class="hover:text-primary-color transition-colors duration-300">Projects</a>
+            <a href="#contact" class="hover:text-primary-color transition-colors duration-300">Contact Me</a>
         </div>
     </header>
 
@@ -56,7 +69,7 @@
             <div class="text-center  max-w-xl order-2 md:order-1 mt-12 md:mt-0 pt-10" style=" font-family: var(--secondary-font);">
                 <p class="text-lg md:text-3xl font-semibold mb-2">Hi,</p>
                 <h1 class="text-xl md:text-5xl font-bold my-2">
-                    I'm <span class="text-[var(--primary-color)]">Ayomide Aina</span>
+                    I'm <span class="text-primary-color">Ayomide Aina</span>
                     <span id="wave" class="inline-block w-8 h-8 mx-1">
                         <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f44b.png" alt=""
                         class="w-full h-full object-contain animate-wave origin-bottom">
@@ -91,7 +104,7 @@
         </section>
 
         <section id="about" class="about max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center p-10" style="font-family: var(--secondary-font);">
-            <div class="md:w-1/2 flex flex-col text-center md:text-left mt-8 md:mt-0">
+            <div class="md:w-1/2 flex flex-col text-center md:text-left mt-6 md:mt-0">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4">About Me</h2>
                 <p class="text-gray-700 dark:text-gray-300 text-lg leading-relaxed max-w-lg">
                     A passionate Frontend Developer who enjoys crafting beautiful, user-friendly, and accessible web experiences.
@@ -101,11 +114,11 @@
                 <div class="flex justify-between md:justify-start gap-8 mt-6">
                     <a href="https://docs.google.com/document/d/1C6fek3Q0fmnSPKI07f3wB0spptNo7mXC/edit?usp=sharing&ouid=115180095202429451015&rtpof=true&sd=true" 
                         target="_blank" rel="noopener noreferrer"
-                        class="bg-[var(--primary-color)] text-sm text-white px-3 md:px-6 py-3 rounded-lg font-semibold hover:bg-[#1d4ed8] hover:scale-105 transition-all duration-300 ease-in-out shadow-md">
+                        class="bg-primary-color text-sm text-white px-3 md:px-6 py-3 rounded-lg font-semibold hover:bg-[#1d4ed8] hover:scale-105 transition-all duration-300 ease-in-out shadow-md">
                         SEE MY RESUME
                     </a>
                     <a href="#projects"
-                        class="bg-gray-800 text-white text-sm px-3 md:px-6 py-3 rounded-lg font-semibold hover:bg-[var(--primary-color)] hover:scale-105 transition-all duration-300 ease-in-out shadow-md">
+                        class="bg-gray-800 text-white text-sm px-3 md:px-6 py-3 rounded-lg font-semibold hover:bg-primary-color hover:scale-105 transition-all duration-300 ease-in-out shadow-md">
                         VIEW PROJECTS
                     </a>
                 </div>
@@ -125,11 +138,11 @@
             <div class="mytools flex flex-wrap justify-center md:justify-start gap-8 mt-10 text-gray-700 dark:text-gray-300">
     
                 <div class="flex flex-col items-center">
-                    <i class="devicon-html5-plain text-[70px] hover:text-[var(--color-accent)] duration-300"></i>
+                    <i class="devicon-html5-plain text-[70px] hover:text-color-accent duration-300"></i>
                     <p class="mt-2 text-lg font-medium">HTML5</p>
                 </div>
                 <div class="flex flex-col items-center">
-                    <i class="devicon-css3-plain text-[70px] hover:text-[var(--primary-color)] duration-300"></i>
+                    <i class="devicon-css3-plain text-[70px] hover:text-primary-color duration-300"></i>
                     <p class="mt-2 text-lg font-medium">CSS3</p>
                 </div>
 
@@ -139,12 +152,12 @@
                 </div>
 
                 <div class="flex flex-col items-center">
-                    <i class="devicon-react-original text-[70px] hover:text-[var(--primary-color)] duration-300"></i>
+                    <i class="devicon-react-original text-[70px] hover:text-primary-color duration-300"></i>
                     <p class="mt-2 text-lg font-medium">React</p>
                 </div>
 
                 <div class="flex flex-col items-center">
-                    <i class="devicon-tailwindcss-plain text-[70px] hover:text-[var(--primary-color)] duration-300"></i>
+                    <i class="devicon-tailwindcss-plain text-[70px] hover:text-primary-color duration-300"></i>
                     <p class="mt-2 text-lg font-medium">Tailwind CSS</p>
                 </div>
 
@@ -154,7 +167,7 @@
                 </div>
 
                 <div class="flex flex-col items-center">
-                    <i class="devicon-bootstrap-plain text-[70px] hover:text-[var(--b-icon-color)] duration-300"></i>
+                    <i class="devicon-bootstrap-plain text-[70px] hover:text-b-icon-color duration-300"></i>
                     <p class="mt-2 text-lg font-medium">Bootstrap</p>
                 </div>
 
@@ -216,32 +229,92 @@
             <h2 class="text-3xl md:text-4xl font-bold my-8 text-center" style=" font-family: var(--heading-font);">Projects</h2>
             <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
                 <div class="bg-white flex flex-col dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+                    <img src="assets/images/kodebuddy.png" alt="KodeBuddy" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold mb-2">KodeBuddy</h3>
+                    <p class="text-[15px] text-gray-700 dark:text-gray-300 mb-4 flex-grow">KodeBuddy is an AI-powered learning assistant that works alongside a Learning Management System (LMS). It gives learners instant help and guidance as they go through their courses, so they spend less time stuck and more time learning.</p>
+                    <div class="flex items-center justify-between gap-3 mt-2">
+                        <div class="flex flex-wrap gap-1.5 min-w-0">
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Next.js</span>
+                        </div>
+                        <a href="https://kodebuddy-ai-fe.vercel.app/" target="_blank" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:text-primary-color transition-colors duration-300">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white flex flex-col dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+                    <img src="assets/images/exclusive-web.png" alt="Exclusive" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Exclusive</h3>
+                    <p class="text-[15px] text-gray-700 dark:text-gray-300 mb-4 flex-grow">Exclusive is an online store for electronics, fashion and home goods. Shoppers can browse flash sales and best sellers, filter by category, pick product options, and save items to a cart or wishlist once they've signed in.</p>
+                    <div class="flex items-center justify-between gap-3 mt-2">
+                        <div class="flex flex-wrap gap-1.5 min-w-0">
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Next.js</span>
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Redux Toolkit</span>
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Firebase Auth</span>
+                        </div>
+                        <a href="https://exclusive-navy.vercel.app/" target="_blank" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:text-primary-color transition-colors duration-300">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white flex flex-col dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
                     <img src="assets/images/restcountries.png" alt="Project 1" class="w-full h-48 object-cover rounded-md mb-4">
                     <h3 class="text-xl font-semibold mb-2">Rest Countries</h3>
-                    <p class="text-gray-700 dark:text-gray-300 mb-4 flex-grow">A web application where users can search for countries, filter by region, view border countries,
+                    <p class="text-[15px] text-gray-700 dark:text-gray-300 mb-4 flex-grow">A web application where users can search for countries, filter by region, view border countries,
                         and access details like population and capital, all powered by API integration.
                     </p>
-                    <a href="https://restcountries-api-omega.vercel.app/" target="_blank" class="text-[var(--primary-color)] font-semibold hover:underline">View Project</a>
+                    <div class="flex items-center justify-between gap-3 mt-2">
+                        <div class="flex flex-wrap gap-1.5 min-w-0">
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">JavaScript</span>
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Bootstrap</span>
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">REST API</span>
+                        </div>
+                        <a href="https://restcountries-api-omega.vercel.app/" target="_blank" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:text-primary-color transition-colors duration-300">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
                 </div>
                 <div class="bg-white flex flex-col dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
                     <img src="assets/images/e commerce.png" alt="Project 2" class="w-full h-48 object-cover rounded-md mb-4">
                     <h3 class="text-xl font-semibold mb-2">E-commerce Website</h3>
-                    <p class="text-gray-700 dark:text-gray-300 mb-4 flex-grow">An e-commerce platform with product listings, shopping cart, and checkout functionality.</p>
-                    <a href="https://e-commerce-theta-blond-28.vercel.app/" target="_blank" class="text-[var(--primary-color)] font-semibold hover:underline">View Project</a>
+                    <p class="text-[15px] text-gray-700 dark:text-gray-300 mb-4 flex-grow">An e-commerce platform with product listings, shopping cart, and checkout functionality.</p>
+                    <div class="flex items-center justify-between gap-3 mt-2">
+                        <div class="flex flex-wrap gap-1.5 min-w-0">
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">JavaScript</span>
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Tailwind CSS</span>
+                        </div>
+                        <a href="https://e-commerce-theta-blond-28.vercel.app/" target="_blank" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:text-primary-color transition-colors duration-300">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
                 </div>
          
                 <div class="bg-white flex flex-col dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
                     <img src="assets/images/ceramics.png" alt="Project 2" class="w-full h-48 object-cover rounded-md mb-4">
                     <h3 class="text-xl font-semibold mb-2">Ceramic Studio </h3>
-                    <p class="text-gray-700 dark:text-gray-300 mb-4 flex-grow">An e-commerce website where users can explore and purchase unique ceramic pieces, read blog posts about ceramics, and connect directly with the CEO. Built with react and tailwind css</p>
-                    <a href="https://ceramicsworkshop.vercel.app/" target="_blank" class="text-[var(--primary-color)] font-semibold hover:underline">View Project</a>
+                    <p class="text-[15px] text-gray-700 dark:text-gray-300 mb-4 flex-grow">An e-commerce website where users can explore and purchase unique ceramic pieces, read blog posts about ceramics, and connect directly with the CEO.</p>
+                    <div class="flex items-center justify-between gap-3 mt-2">
+                        <div class="flex flex-wrap gap-1.5 min-w-0">
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">React</span>
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Tailwind CSS</span>
+                        </div>
+                        <a href="https://ceramicsworkshop.vercel.app/" target="_blank" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:text-primary-color transition-colors duration-300">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
                 </div>
 
                 <div class="bg-white flex flex-col dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
                     <img src="assets/images/artstudio.png" alt="Project 3" class="w-full h-48 object-cover rounded-md mb-4">
                     <h3 class="text-xl font-semibold mb-2">Art Studio Website</h3>
-                    <p class="text-gray-700 dark:text-gray-300 mb-4 flex-grow">A website for an art studio featuring galleries, artist profiles, and event information built Bootstrap.</p>
-                    <a href="https://ayomideaina.github.io/artStudio/"target="_blank"  class="text-[var(--primary-color)] font-semibold hover:underline">View Project</a>
+                    <p class="text-[15px] text-gray-700 dark:text-gray-300 mb-4 flex-grow">A website for an art studio featuring galleries, artist profiles, and event information.</p>
+                    <div class="flex items-center justify-between gap-3 mt-2">
+                        <div class="flex flex-wrap gap-1.5 min-w-0">
+                            <span class="bg-blue-50 text-blue-800 ring-1 ring-blue-200 dark:bg-blue-500/20 dark:text-blue-100 dark:ring-blue-400/50 text-[11px] font-semibold px-2 py-1 rounded-full whitespace-nowrap">Bootstrap</span>
+                        </div>
+                        <a href="https://ayomideaina.github.io/artStudio/" target="_blank" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:text-primary-color transition-colors duration-300">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
                 </div>  
             </div>
         </section>
