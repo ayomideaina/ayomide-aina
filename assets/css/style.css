@@ -45,3 +45,23 @@
 .animate-fadeIn {
   animation: fadeIn 1s ease-out forwards;
 }
+
+/* Technology pills on project cards */
+.pill {
+  background: #eff6ff;
+  color: #1e40af;
+  box-shadow: 0 0 0 1px #bfdbfe;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pill {
+    background: rgb(59 130 246 / 0.2);
+    color: #dbeafe;
+    box-shadow: 0 0 0 1px rgb(96 165 250 / 0.5);
+  }
+}
