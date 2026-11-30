@@ -9,19 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              'primary-color': 'var(--primary-color)',
-              'color-accent': 'var(--color-accent)',
-              'b-icon-color': 'var(--b-icon-color)',
-            },
-          },
-        },
-      };
-    </script>
+    <script src="assets/tailwind.config.js"></script>
     <link rel="stylesheet" href="assets/css/style.css" />
     <link
     rel="stylesheet"
@@ -87,7 +75,7 @@
                         class="bg-[#171515] text-white py-3 px-4 rounded-full text-lg hover:bg-[#171515] transition duration-300">
                         <i class="fa-brands fa-github"></i>
                     </a>
-                    <a href="https://linkedin.com/in/ayomideaina" target="_blank"
+                    <a href="https://www.linkedin.com/in/ayomide-aina/" target="_blank"
                         class="bg-[#0A66C2] text-white py-3 px-4 rounded-full text-lg hover:bg-[#171515] transition duration-300">
                         <i class="fa-brands fa-linkedin-in"></i>
                     </a>
@@ -95,7 +83,7 @@
                         class="bg-[#EA4335] text-white py-3 px-4 rounded-full text-lg hover:bg-[#171515] transition duration-300">
                         <i class="fa-solid fa-envelope"></i>
                     </a>
-                    <a href="https://hashnode.com/@ayomideaina" target="_blank"
+                    <a href="https://hashnode.com/@ainaayomide" target="_blank"
                         class="bg-[#2962FF] text-white py-3 px-4 rounded-full text-lg hover:bg-[#171515] transition duration-300">
                         <i class="fa-brands fa-hashnode"></i>
                     </a>
@@ -112,7 +100,7 @@
                     and I aim to bridge that gap through thoughtful frontend development
                 </p>
                 <div class="flex justify-between md:justify-start gap-8 mt-6">
-                    <a href="https://docs.google.com/document/d/1C6fek3Q0fmnSPKI07f3wB0spptNo7mXC/edit?usp=sharing&ouid=115180095202429451015&rtpof=true&sd=true" 
+                    <a href="https://docs.google.com/document/d/1IL4BwehN2Clt48PkfePIq-C0VamtJYn3/edit?usp=drive_link&ouid=115180095202429451015&rtpof=true&sd=true" 
                         target="_blank" rel="noopener noreferrer"
                         class="bg-primary-color text-sm text-white px-3 md:px-6 py-3 rounded-lg font-semibold hover:bg-[#1d4ed8] hover:scale-105 transition-all duration-300 ease-in-out shadow-md">
                         SEE MY RESUME
@@ -152,13 +140,28 @@
                 </div>
 
                 <div class="flex flex-col items-center">
+                    <i class="devicon-typescript-plain text-[70px] hover:text-blue-600 duration-300"></i>
+                    <p class="mt-2 text-lg font-medium">TypeScript</p>
+                </div>
+
+                <div class="flex flex-col items-center">
                     <i class="devicon-react-original text-[70px] hover:text-primary-color duration-300"></i>
                     <p class="mt-2 text-lg font-medium">React</p>
                 </div>
 
                 <div class="flex flex-col items-center">
+                    <i class="devicon-nextjs-plain text-[70px] hover:text-black dark:hover:text-white duration-300"></i>
+                    <p class="mt-2 text-lg font-medium">Next.js</p>
+                </div>
+
+                <div class="flex flex-col items-center">
                     <i class="devicon-tailwindcss-plain text-[70px] hover:text-primary-color duration-300"></i>
                     <p class="mt-2 text-lg font-medium">Tailwind CSS</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <i class="devicon-materialui-plain text-[70px] hover:text-blue-500 duration-300"></i>
+                    <p class="mt-2 text-lg font-medium">Material UI</p>
                 </div>
 
                 <div class="flex flex-col items-center">
@@ -178,6 +181,16 @@
         <section id="experience" class="max-w-6xl mx-auto flex flex-col items-center p-10">
             <h2 class="text-3xl md:text-4xl font-bold mb-8" style=" font-family: var(--heading-font);">Work Experience</h2>
             <div class="w-full space-y-8">
+                <div class="bg-white dark:bg-gray-800 p-10 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105 animate-fadeIn">
+                    <h3 class="text-2xl font-semibold mb-2">Frontend Developer</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">KodeHauz Solutions | January 2026 - Present</p>
+                    <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Contribute to a production web product built with Next.js, TypeScript, and Material UI, delivering features in a collaborative remote team.</li>
+                        <li>Build and maintain reusable, type-safe UI components and responsive page layouts aligned with product designs.</li>
+                        <li>Connect frontend views to backend APIs and wire live data into application workflows and dashboards.</li>
+                        <li>Work with design and backend teammates to troubleshoot issues, improve maintainability, and deliver consistent user experiences.</li>
+                    </ul>
+                </div>
                 <div class="bg-white dark:bg-gray-800 p-10 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105 animate-fadeIn">
                     <h3 class="text-2xl font-semibold mb-2">Frontend Developer Intern</h3>
                     <p class="text-gray-600 dark:text-gray-300 mb-4">Free lancer | January 2025 - Present</p>
@@ -350,6 +363,8 @@
         <div class="max-w-6xl mx-auto text-center text-gray-700 dark:text-gray-300" style=" font-family: var(--secondary-font);">
             &copy; <span id="currentYear"></span> Ayomide Aina. All rights reserved.
         </div>
+    </footer>
+    
     <script src="assets/script.js"></script>
 </body>
 </html>
